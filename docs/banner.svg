@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">ARA 4084 · Guide</title>
+  <desc id="desc">Holidays and Special Dates — Crystal core, local-first, trilingual celebrations agent</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0891b2"/>
+      <stop offset="1" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <circle cx="1040" cy="58" r="110" fill="#ffffff" opacity="0.12"/>
+  <circle cx="1120" cy="260" r="150" fill="#ffffff" opacity="0.08"/>
+  <text x="72" y="112" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#ffffff">ARA 4084 · Guide</text>
+  <text x="74" y="168" font-family="Arial, Helvetica, sans-serif" font-size="34" fill="#e0f2fe">Holidays &amp; Special Dates</text>
+  <text x="74" y="222" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#cffafe">Crystal core · local-first · EN / PT / ES</text>
+</svg>
